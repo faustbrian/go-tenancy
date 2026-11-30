@@ -82,7 +82,7 @@ jobs:
           ref: d38bf31e7403501075442de9fde78f9479052996
           path: security-tooling
           persist-credentials: false
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version: '1.27.2'
           cache: false
@@ -176,7 +176,7 @@ jobs:
           test "$(git rev-parse 'v2.0.0^{commit}')" = 7f52a96aecc0760efec83826cd1d68490f895dcd
           # Runtime parity excludes current verifier policy; keep the published source contract.
           git diff --exit-code v2.0.0 -- '*.go' go.mod go.sum api specification
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version: '1.27.2'
           cache: false
