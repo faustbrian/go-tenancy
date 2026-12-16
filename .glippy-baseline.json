@@ -2,6 +2,13 @@
   "schema_version": 2,
   "entries": [
     {
+      "rule_id": "context/no-stored-context",
+      "path": "background.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "17d88f0755417867681ded877cf0dcab3302d07a42d31b0f2861a1352ec787bb",
+      "count": 1
+    },
+    {
       "rule_id": "call-without-context",
       "path": "http/fuzz_test.go",
       "message_key": "call-without-context",
@@ -65,6 +72,13 @@
       "count": 1
     },
     {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "identity.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "b34a82b2cafdbab257fa34cf74e6273a60a371cecb20b0766f41059633708724",
+      "count": 1
+    },
+    {
       "rule_id": "missing-enum-switch-case",
       "path": "integration.go",
       "message_key": "missing-cases",
@@ -83,6 +97,13 @@
       "path": "namespace.go",
       "message_key": "discarded-error",
       "source_fingerprint": "fbe53971c886e13ed58c1723b1bfaa0929b205ee7d8bafed5af7c7598a6c262f",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "postgres/manager.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "753a1814968878a5c5ce71277ed6fc2b62d4cc92c799fbf6146216ca796ad0c5",
       "count": 1
     },
     {
