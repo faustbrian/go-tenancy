@@ -1,0 +1,96 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "call-without-context",
+      "path": "http/fuzz_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "9ecd209de1830467487e72836259f630fd0dcdd95fc6ba645d349604fe76dc91",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "http/http_edge_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "184cfb05f172140001c2bc905b00127e7d26c462978dd10d912dc17a7d33f077",
+      "count": 2
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "http/http_edge_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "ff4f7ca1fc8d17d13e013448810d9f077edcd52f1016ace8f0ae64a7563f9197",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "http/http_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "0eb30f8893ff11273aacb11ec74fae9101bd61ab6577a2180e61af118cf1ee51",
+      "count": 2
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "http/http_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "1d016399c53e8dd60e8826dd338b176ba77f0d27fa20841eb92e99b8d012fa55",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "http/http_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "383732fb67eb54fb837a03cd3203b638a2787ddfb1eb904e31ca0b5ef2ed8734",
+      "count": 2
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "http/http_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "50d42ea2f62a13d419446806f39e68ec73c0e6e847402af5501d3570967a40f7",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "http/http_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "5555a7ad582a83628b3cc19e1ac7c80bd93d25a3d3b486457bf34af6949001a3",
+      "count": 2
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "http/http_test.go",
+      "message_key": "nil-method-call",
+      "source_fingerprint": "50af0da9c9189d93e90feeea9d05915d43dd2bde0914a7592fb27ff86536a95d",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "integration.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "7ffcdd63ac8e089dda8cc88a2ea6d48c75379bf8219bf5ac74e9978ac503f71b",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "jsonrpc/jsonrpc_test.go",
+      "message_key": "nil-method-call",
+      "source_fingerprint": "f13ce5e5d82b41af7a82accc71be093fffb82b62406c5089f591ffe8b5f18050",
+      "count": 1
+    },
+    {
+      "rule_id": "discarded-error",
+      "path": "namespace.go",
+      "message_key": "discarded-error",
+      "source_fingerprint": "fbe53971c886e13ed58c1723b1bfaa0929b205ee7d8bafed5af7c7598a6c262f",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "propagation.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "b614446a317db8a64443df8d2d67652098336f11f901da54d4122c19deb9ad08",
+      "count": 1
+    }
+  ]
+}
