@@ -12,6 +12,16 @@ versioning once released.
   administrative lifetimes, and PostgreSQL commit/cleanup boundaries in source
   contracts and narrowly affected guidance.
 
+### Changed
+
+- Run CI with this repository's own `scripts/check.sh` and standard tools
+  pinned in `tools/go.mod`: `go vet`, race-enabled tests, glippy, govulncheck,
+  gosec, gitleaks and apidiff, with PostgreSQL as a service container. The
+  repository no longer depends on go-library-tools; `.golib.yaml`,
+  `modules.json`, `packages.json`, the Makefile, the cspell setup, the API
+  text baselines, the development security diagnostic and the
+  `.verification` evidence are removed.
+
 ## 2.0.3 - 2026-10-22
 
 ### Changed

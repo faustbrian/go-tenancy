@@ -2,9 +2,6 @@
 
 [![CI](https://github.com/faustbrian/go-tenancy/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/faustbrian/go-tenancy/actions/workflows/ci.yml)
 [![CodeQL](https://img.shields.io/badge/CodeQL-required-blue)](https://github.com/faustbrian/go-tenancy/actions/workflows/ci.yml)
-[![Coverage](https://img.shields.io/badge/coverage-risk_selected-blue)](CONTRIBUTING.md#verification)
-[![Mutation](https://img.shields.io/badge/mutation-optional_local%2Fselected_scheduled-blue)](CONTRIBUTING.md#verification)
-[![Documentation](https://img.shields.io/badge/docs-checked_in_CI-blue)](docs/)
 [![Go Reference](https://pkg.go.dev/badge/github.com/faustbrian/go-tenancy/v2.svg)](https://pkg.go.dev/github.com/faustbrian/go-tenancy/v2)
 [![Release](https://img.shields.io/github/v/release/faustbrian/go-tenancy?sort=semver)](https://github.com/faustbrian/go-tenancy/releases)
 [![Go](https://img.shields.io/badge/go-1.27.0-00ADD8?logo=go)](https://go.dev/)
@@ -151,7 +148,6 @@ they cannot prove isolation in application paths that bypass those seams.
 
 Detailed adoption and security guidance is in [`docs/`](docs/): trust and
 service propagation, integrations, PostgreSQL/RLS, administration, migration,
-the [source documentation audit](docs/source-documentation-audit.md),
 the exhaustive boundary inventory, static-analysis boundaries, hardening
 evidence, security caveats, and FAQ.
 The checked-in `analysis.yml` and `bash scripts/check-analyzers.sh` fixture provide executable
@@ -159,21 +155,13 @@ negative proof for declared direct-provider, context-replacement, and telemetry
 cardinality bypasses.
 The current threat-to-test mapping and residual trust boundaries are recorded
 in [`docs/security-review.md`](docs/security-review.md).
-Shared construction, ownership, lifecycle, and composition expectations are in
-the versioned [Golib ecosystem index](https://github.com/faustbrian/go-library-tools/tree/v2.1.1/docs/ecosystem)
-and its [Foundations family](https://github.com/faustbrian/go-library-tools/blob/v2.1.1/docs/ecosystem/design-language.md#package-families-and-selection).
 
-Start development with standalone `GOWORK=off go test ./...`. Bounded
-`make check` and `make ci` consume the public verifier and retain the manifest's
-PostgreSQL service and `integration` tag; `make check-full` preserves full
-qualification. See [contributor guidance](CONTRIBUTING.md#verification) for
-seed-versus-active fuzzing, optional local mutation and real-service boundaries.
+Start development with standalone `GOWORK=off go test ./...`.
+`scripts/check.sh` runs the same checks as CI, with the `integration` tag; the
+live PostgreSQL tests skip unless `POSTGRES_URL` is set, and CI provides it.
+See [contributor guidance](CONTRIBUTING.md#verification) for seed-versus-active
+fuzzing and real-service boundaries.
 
 ## Documentation navigation
 
 [Complete documentation map](docs/README.md#complete-documentation-map) · [Current source package map](docs/package-map.md)
-
-Use the [versioned ecosystem entry](https://github.com/faustbrian/go-library-tools/tree/v2.1.1/docs/ecosystem) for package
-selection. The [frozen compatibility cohort](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/compatibility-sets.md)
-is separate from current package releases and unpublished source changes.
-Adopting them does not silently update that cohort.

@@ -13,9 +13,8 @@ protocol behavior, persistence schemas, environment variables, command output,
 resource ownership, ordering, retry/idempotency semantics, and documented
 defaults. A compile-compatible change can still be behaviorally breaking.
 
-The released v1 API is retained in `api/v1-baseline.txt`. The published v2
-module is checked against `api/v2-baseline.txt`; the baselines are independent
-because v2 intentionally changes JSON-RPC injection behavior. Both published
+CI checks the v2 module's exported API with apidiff against the pull request's
+base. v2 intentionally changes JSON-RPC injection behavior; both published
 major lines retain their own compatibility contracts.
 
 Specification-backed modules MUST NOT diverge from their declared standards.
