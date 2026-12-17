@@ -1,6 +1,6 @@
 # Documentation
 
-[Repository entry](../README.md) · [Versioned ecosystem](https://github.com/faustbrian/go-library-tools/tree/v2.1.1/docs/ecosystem)
+[Repository entry](../README.md)
 
 Start with the repository README for installation, ownership and version
 boundaries, then select the guide for your operation.
@@ -19,5 +19,4 @@ boundaries, then select the guide for your operation.
 - [Tenancy threat model v2](security/threat-model-v2.md) — `docs/security/threat-model-v2.md`
 - [Security review and isolation matrix](security-review.md) — `docs/security-review.md`
 - [Security model](security.md) — `docs/security.md`
-- [Source documentation audit](source-documentation-audit.md) — `docs/source-documentation-audit.md`
 - [Trust and propagation](trust.md) — `docs/trust.md`
